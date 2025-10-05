@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Ordering System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        .menu-item {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Order Your Food</h1>
+    <form id="orderForm">
+        <div class="menu-item">
+            <input type="checkbox" id="item1" value="1500">
+            <label for="item1">Tomahawk Steak</label>
+        </div>
+        <div class="menu-item">
+            <input type="checkbox" id="item2" value="1000">
+            <label for="item2">Mixed Sashimi</label>
+        </div>
+        <div class="menu-item">
+            <input type="checkbox" id="item3" value="300">
+            <label for="item3">French Fries</label>
+        </div>
+        <div class="menu-item">
+            <input type="checkbox" id="item4" value="100">
+            <label for="item4">Sparkling Water</label>
+        <div class="menu-item">
+            <input type="checkbox" id="item5" value="60">
+            <label for="item5">Coke</label>
+        </div>
+        <h2>Your Information</h2>
+        <input type="text" id="name" placeholder="Enter your name" required><br>
+        <input type="text" id="address" placeholder="Enter your address" required><br>
+        <input type="text" id="phone" placeholder="Enter your phone number" required><br>
+        <input type="button" value="Submit Order" py-click="process_order">
+    </form>
+    <div id="receipt"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
